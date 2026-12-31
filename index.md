@@ -7,7 +7,7 @@ description: Thoughtfully crafted utilities and tools for macOS.
 <style>
   .app-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Changed 380px to 280px */
     gap: 1.5rem;
     margin: 2rem 0;
   }
