@@ -183,6 +183,36 @@ Focused, lightweight, and native tools built to boost productivity and enhance y
     </div>
   </div>
 
+  <!-- Back-Pack -->
+  <div class="app-card">
+    <div>
+      <div class="app-header">
+        <img class="app-icon" src="assets/icons/backpack_128.png" alt="Back-Pack Icon" />
+        <h3 class="app-title">Back-Pack</h3>
+      </div>
+      <p class="app-desc">Back-Pack - Local-First native tracking app that keeps all your projects tasks and risks in your own backpack. Your projects mission control. Zero subscription required.</p>
+    </div>
+    <div class="app-actions">
+      <a href="https://barshasantak.github.io/back-pack" target="_blank" rel="noopener" class="btn btn-secondary">Learn More</a>
+      <a href="https://apps.apple.com/us/app/back-pack/id6837840600?mt=12" target="_blank" rel="noopener" class="btn btn-primary">App Store ↗</a>
+    </div>
+  </div>
+
+  <!-- Prompt-Vault -->
+  <div class="app-card">
+    <div>
+      <div class="app-header">
+        <img class="app-icon" src="assets/icons/promptvault_128.png" alt="Prompt-Vault Icon" />
+        <h3 class="app-title">Prompt-Vault</h3>
+      </div>
+      <p class="app-desc">Prompt-Vault is the fast, native, private home for your best prompts, neatly organized with folders and tags, impossible to lose, and stored 100% locally on your Mac.</p>
+    </div>
+    <div class="app-actions">
+      <a href="https://barshasantak.github.io/prompt-vault" target="_blank" rel="noopener" class="btn btn-secondary">Learn More</a>
+      <a href="https://apps.apple.com/us/app/prompt-vault/id6845387474?mt=12" target="_blank" rel="noopener" class="btn btn-primary">App Store ↗</a>
+    </div>
+  </div>
+  
 </div>
 
  <br>
